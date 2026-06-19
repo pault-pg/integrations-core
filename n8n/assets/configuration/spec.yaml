@@ -1,4 +1,5 @@
 name: n8n
+fleet_configurable: true
 files:
 - name: n8n.yaml
   discovery:
